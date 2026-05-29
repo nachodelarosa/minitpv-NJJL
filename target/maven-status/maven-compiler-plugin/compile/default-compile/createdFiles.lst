@@ -1,0 +1,10 @@
+org/iesvdm/config/DatabaseConnection.class
+org/iesvdm/repository/ProductRepository.class
+org/iesvdm/model/Product.class
+org/iesvdm/service/SaleService.class
+org/iesvdm/ui/TerminalMenu.class
+org/iesvdm/model/Sale.class
+org/iesvdm/model/SaleLine.class
+org/iesvdm/repository/SaleRepository.class
+org/iesvdm/service/ProductService.class
+org/iesvdm/App.class

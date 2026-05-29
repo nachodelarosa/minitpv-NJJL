@@ -1,0 +1,10 @@
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/App.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/service/ProductService.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/service/SaleService.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/model/Product.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/repository/SaleRepository.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/config/DatabaseConnection.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/repository/ProductRepository.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/model/Sale.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/ui/TerminalMenu.java
+/home/administrador/ENTORNOS DE DESARROLLO/minitpv/src/main/java/org/iesvdm/model/SaleLine.java
